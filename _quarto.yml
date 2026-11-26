@@ -21,21 +21,17 @@ website:
     collapse-below: lg
     tools-collapse: false
 
-    left:
-      - text: "Home"
-        href: index.qmd
-         #index.qmd
-      # - text: "Research"
-      #   href: research.qmd
-      # - text: "Projects"
-      #   href: projects.qmd
-      # - text: "Systems"
-      #   href: systems.qmd
+    right:
+      - text: "Research"
+        href: research.qmd
+      # - text: "Notes"
+      #   href: notes.qmd
       - text: "Blog"
         href: "https://ecn-mathline.blogspot.com/"
+      # - text: "Projects"
+      #   href: projects.qmd
       # - text: "About"
       #   href: about.qmd
-    right:
       # - icon: github
       #   href: "https://github.com/freddyogdo"
       - icon: linkedin
@@ -54,10 +50,7 @@ execute:
 
 format:
   html:
-    theme:
-      light: cosmo
-      dark: darkly
-    css: styles_quant_homepage2.css
+    theme: [darkly, theme/quant.scss]
     toc: false
     # toc: true
     toc-depth: 3

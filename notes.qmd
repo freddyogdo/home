@@ -1,0 +1,26 @@
+---
+pagetitle: "Technical Notes | Freddy Ogando"
+page-layout: full
+toc: false
+listing:
+  contents: posts
+  type: default
+  sort: "date desc"
+  categories: true
+  sort-ui: false
+  filter-ui: false
+---
+
+::: {.home}
+
+::: {.page-intro}
+::: {.eyebrow}
+<!--  Methods & Technical Notes -->
+:::
+
+<!--  # Technical Notes -->
+
+Reproducible implementations of econometric methods, quantitative models, diagnostics, and research workflows.
+:::
+
+:::

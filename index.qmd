@@ -1,219 +1,327 @@
 ---
-title: "Freddy Ogando"
-description: "Quantitative Development, Macro-Financial Risk Research, econometrics, financial engineering, and reproducible research systems."
+pagetitle: "Freddy Ogando | Quantitative Research"
+description: "Quantitative research, econometrics and macro-financial risk: research-grade software at the intersection of economics, applied mathematics and computer science."
 page-layout: full
 toc: false
-# format:
-#   html:
-#     page-layout: full
-execute:
-  freeze: auto
 ---
 
-::: {.hero-block}
+::::::::: {.home}
 
-::: {.hero-kicker}
-Quantitative Research  |  Development  |  Macro-Financial Risk
+<!-- ============================== HERO ============================== -->
+
+:::::: {.hero}
+
+::::: {.hero-copy}
+
+::: {.eyebrow}
+Quantitative Research · Econometrics · Financial Risk
 :::
 
-# Quantitative research and computational tool development for data-driven decision-making
+# Quantitative research and development for data-driven decision-making
 
-At the intersection of economic reasoning, applied mathematics and computer science.
-
+::: {.hero-name}
+Freddy Ogando
 :::
+
+::: {.gold-rule}
+:::
+
+::: {.hero-lead}
+Econometrics, quantitative modeling, and research-grade software at the intersection of economics, applied mathematics, and computer science.
+:::
+
+
+::: {.hero-actions}
+[Selected Research &nbsp;→](#selected-research){.btn-q}
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/freddy-manuel-ogando-86105799/){.btn-q-outline}
+:::
+
+::: {.stack}
+R · Python · C++ · SQL · MATLAB
+:::
+
+:::::
+
+::::: {.hero-art}
+
+::: {.hero-aside aria-hidden="true"}
+Data<br>Models<br>Insights<br>Real impact
+:::
+
+![](assets/img/hero-surface.png){fig-alt="Gold wireframe surface of a probability density surrounded by orbit rings"}
+
+::: {.hero-tagline}
+From data to understanding.<br>From research to impact.
+:::
+
+:::::
+
+::::::
+
+
+
 
 ::: {.section-lead}
 The central purpose of this space is simple: to share applied knowledge and contribute to a more rigorous understanding of macroeconomics, financial systems, and evolving risk. It is guided by the view that research and models should not only describe empirical patterns, but also explain underlying mechanisms, support decision-making, and contribute to the development of intelligent systems.
 :::
 
 
-<!-- ## Selected work {#selected-work .section-title} -->
+<!-- ========================= SELECTED RESEARCH ========================= -->
 
+:::::: {.q-section #selected-research}
 
-<!-- ::: {.q-grid} -->
+::: {.section-head}
+## Selected Research
 
-<!-- ::: {.q-card .project-card .span-6} -->
-<!-- ::: {.project-meta} -->
-<!-- Flagship research system -->
-<!-- ::: -->
+[View all research](research.qmd){.arrow-link}
+:::
 
-<!-- ### Macro-Financial Risk Engine -->
+::::: {.card-grid .cols-3}
 
-<!-- A reproducible platform for monitoring macro-financial stress, funding fragility, FX pressure, and policy-shock transmission using high-frequency financial and macroeconomic data. -->
+:::: {.q-panel .paper-card}
+::: {.paper-thumb}
+[![](assets/img/thumb-deposits.png){fig-alt="Illustrative deposit time series"}](https://sb.gob.do/publicaciones/publicaciones-tecnicas/volatilidad-y-dinamica-de-los-depositos-en-el-sistema-financiero/)
+:::
 
-<!-- - GARCH-X volatility models with exogenous macro-financial regressors. -->
-<!-- - Event-study modules for monetary-policy and liquidity shocks. -->
-<!-- - Rolling betas, conditional volatility dashboards, and stress indicators. -->
-<!-- - Quarto reports with automated tables, figures, and executive summaries. -->
-<!-- ::: -->
+[Volatility · EWMA]{.tag}
 
-<!-- ::: {.q-card .project-card .span-6} -->
-<!-- ::: {.project-meta} -->
-<!-- Funding stability research -->
-<!-- ::: -->
+### Volatility and Dynamics of Deposits
 
-<!-- ### Deposit Funding Stability Lab -->
+Empirical evidence on the volatility of bank deposits using daily data, historical volatility and EWMA models, and its link to funding costs and financial conditions.
 
-<!-- Empirical research program on deposit behavior by economic agent and currency denomination, treating daily deposit flows as informative signals of liquidity, currency preference, and risk perception. -->
+::: {.paper-meta}
+2025 · Technical publication
+:::
 
-<!-- - Agent-level heterogeneity: households, firms, financial sector, public sector, and non-residents. -->
-<!-- - Local-currency versus foreign-currency deposit dynamics. -->
-<!-- - Core, stable, and structural deposit concepts for liquidity-risk and IRRBB analysis. -->
-<!-- - Confidential-data safe design using anonymized, synthetic, or public examples. -->
-<!-- ::: -->
+::: {.paper-links}
+[Official page](https://sb.gob.do/publicaciones/publicaciones-tecnicas/volatilidad-y-dinamica-de-los-depositos-en-el-sistema-financiero/){.arrow-link}
+[PDF](https://sb.gob.do/media/cimpg0xe/wp_fo_dynamic_of_deposits_and_volatility_v3.pdf){.arrow-link}
+:::
+::::
 
-<!-- ::: {.q-card .project-card .span-6} -->
-<!-- ::: {.project-meta} -->
-<!-- Network econometrics -->
-<!-- ::: -->
+:::: {.q-panel .paper-card}
+::: {.paper-thumb}
+[![](assets/img/thumb-irf.png){fig-alt="Illustrative impulse response with credible band"}](https://sb.gob.do/publicaciones/publicaciones-tecnicas/dinamica-entre-el-credito-y-la-actividad-economica/)
+:::
 
-<!-- ### Systemic Risk Network Platform -->
+[BVAR]{.tag}
 
-<!-- A bank-borrower network framework for studying contagion, credit concentration, liquidity-shock propagation, and network-amplified macro-financial risk. -->
+### Dynamics Between Credit and Economic Activity
 
-<!-- - Bipartite and projected network construction. -->
-<!-- - Network-augmented local projections and event-study models. -->
-<!-- - Contagion simulation and exposure concentration metrics. -->
-<!-- - R/Python modules with reproducible documentation and tests. -->
-<!-- ::: -->
+A structural analysis of the short-run interactions between credit conditions and real activity, at aggregate and sector level, using Bayesian VAR models.
 
-<!-- ::: {.q-card .project-card .span-6} -->
-<!-- ::: {.project-meta} -->
-<!-- Quant dev portfolio -->
-<!-- ::: -->
+::: {.paper-meta}
+2025 · Technical publication · with Ítalo López
+:::
 
-<!-- ### High-Performance Quant Toolkit -->
+::: {.paper-links}
+[Official page](https://sb.gob.do/publicaciones/publicaciones-tecnicas/dinamica-entre-el-credito-y-la-actividad-economica/){.arrow-link}
+[PDF](https://sb.gob.do/media/pimifmvl/din%C3%A1mica-entre-el-cr%C3%A9dito-y-la-actividad-econ%C3%B3mica.pdf){.arrow-link}
+:::
+::::
 
-<!-- A modular library of numerical and statistical tools for quantitative finance: simulation, backtesting, volatility estimation, model diagnostics, and risk analytics. -->
+:::: {.q-panel .paper-card}
+::: {.paper-thumb}
+[![](assets/img/thumb-garch.png){fig-alt="Illustrative volatility clustering series"}](https://sb.gob.do/publicaciones/publicaciones-tecnicas/sensibilidad-de-los-depositos-a-las-condiciones-financieras/)
+:::
 
-<!-- - C++/Rcpp acceleration for Monte Carlo simulation and matrix-intensive routines. -->
-<!-- - Python pipelines for feature engineering, ML signals, SHAP explainability, and backtesting. -->
-<!-- - Robust software practices: CI, unit tests, benchmarks, documentation, and versioning. -->
-<!-- - Clear separation between research notebooks and production-ready modules. -->
-<!-- ::: -->
+[Financial Conditions]{.tag}
 
-<!-- ::: -->
+### Sensitivity of Deposits to Financial Conditions
 
+Behavioral patterns and the sensitivity of deposit flows to shifts in interest rates, liquidity conditions and broader macro-financial pressures.
 
+::: {.paper-meta}
+2025 · Analytical note
+:::
 
-<!-- ## Technical stack {.section-title} -->
+::: {.paper-links}
+[Official page](https://sb.gob.do/publicaciones/publicaciones-tecnicas/sensibilidad-de-los-depositos-a-las-condiciones-financieras/){.arrow-link}
+[PDF](https://sb.gob.do/media/y3qoxczu/nota_anl_sensibilidad_depositos_a_las_condiciones_fin_v2.pdf){.arrow-link}
+:::
+::::
 
-::: {.q-grid}
+:::::
 
-::: {.q-card .span-4}
+::::::
+
+<!-- ============================== PILLARS ============================== -->
+
+:::::: {.pillars}
+
+:::: {.pillar}
+::: {.pillar-icon}
+<i class="bi bi-book"></i>
+:::
+::: {.body}
 ### Quantitative Development
 
 R, C++, SQL, Python, and MatLab.
 
 The objective is to support the development of research-grade, production-oriented pipelines for data processing, signal construction, model estimation, and high-performance implementation.
 
+[Explore Research &nbsp;→](research.qmd){.btn-q-outline}
 :::
+::::
 
-::: {.q-card .span-4}
+:::: {.pillar}
+::: {.pillar-icon}
+<i class="bi bi-gear"></i>
+:::
+::: {.body}
 ### Reproducible Research Infrastructure
 
 Quarto, Git/GitHub, LaTeX, research standards, and automated reporting.
 
-Promote transparent, version-controlled workflows, rigorous empirical validation, and repeatable macro-financial research through modern tools and reproducible practices.
+Reproducible implementations of econometric methods, quantitative models, diagnostics, and research workflows.
 
+<!-- [Explore Technical Notes &nbsp;→](notes.qmd){.btn-q-outline} -->
+:::
+::::
+
+:::: {.pillar}
+::: {.pillar-icon}
+<i class="bi bi-bar-chart-line"></i>
+:::
+::: {.body}
+### Applied Insights
+
+Macro Data and Signal Modeling
+
+Focused analyses translating quantitative evidence into insights for financial-system monitoring, risk assessment, and decision-making.
+
+[Explore Insights &nbsp;→](https://ecn-mathline.blogspot.com/){.btn-q-outline}
+:::
+::::
+
+::::::
+
+<!-- =========================== RESEARCH AREAS =========================== -->
+
+:::::: {.q-section}
+
+::: {.section-head}
+## Research Areas
+
+Bridging theory, data, and real-world impact.
 :::
 
-::: {.q-card .span-4}
-### Macro Data and Signal Modeling
+::::: {.card-grid .cols-4}
 
-Time-series, high-frequency indicators, feature engineering, backtesting, and diagnostics.
+:::: {.q-panel .area-card}
+::: {.area-img}
+![](assets/img/area-macro.png){fig-alt=""}
+:::
+::: {.area-body}
+### Macro-Financial Econometrics
 
-Focus on transforming macro-financial information into structured indicators, predictive signals, and empirically testable insights.
+Empirical analysis of macro-financial dynamics, monetary transmission, and systemic risk.
+:::
+::::
 
+:::: {.q-panel .area-card}
+::: {.area-img}
+![](assets/img/area-stability.png){fig-alt=""}
+:::
+::: {.area-body}
+### Financial Stability & Risk
+
+Measurement, monitoring, and modeling of funding fragility, financial vulnerabilities and tail risks.
+:::
+::::
+
+:::: {.q-panel .area-card}
+::: {.area-img}
+![](assets/img/area-modeling.png){fig-alt=""}
+:::
+::: {.area-body}
+### Quantitative Modeling & Signals
+
+Time series, machine learning, and structural models turning macro-financial data into testable signals.
+:::
+::::
+
+:::: {.q-panel .area-card}
+::: {.area-img}
+![](assets/img/area-engineering.png){fig-alt=""}
+:::
+::: {.area-body}
+### Research Engineering
+
+Reproducible research, data pipelines, and high-performance computing for empirical analysis.
+:::
+::::
+
+:::::
+
+::::::
+
+<!-- ========================= RESEARCH SOFTWARE ========================= -->
+
+:::::: {.q-section}
+
+::: {.section-head}
+## Research Software & Computational Systems
+
+Tools for rigorous, reproducible, and scalable research.
 :::
 
+::::: {.card-grid .cols-3}
+
+:::: {.q-panel .tool-card}
+::: {.tool-icon}
+<i class="bi bi-graph-up"></i>
+:::
+::: {.body}
+### Visualization Engine
+
+Publication-quality charts and interactive visualizations for economic and financial data.
+:::
+::::
+
+:::: {.q-panel .tool-card}
+::: {.tool-icon}
+<i class="bi bi-database"></i>
+:::
+::: {.body}
+### Data Pipelines
+
+Automated collection, cleaning, and transformation workflows in R, Python and SQL.
+:::
+::::
+
+:::: {.q-panel .tool-card}
+::: {.tool-icon}
+<i class="bi bi-diagram-3"></i>
+:::
+::: {.body}
+### Model Diagnostics
+
+Model evaluation, robustness checks, and diagnostic tools for empirical research.
+:::
+::::
+
+:::::
+
+::::::
+
+<!-- ============================== CLOSING ============================== -->
+
+:::::: {.closing}
+
+::: {.mountains}
+<!--![](assets/img/footer-mountains.png){fig-alt=""} -->
 :::
 
+> "Better models for a more stable and informed financial world."
 
-
-::: {.research-hero}
-## Applied Macro-Financial Risk Research
-
-Selected technical research that I have authored or co-authored, focused on financial stability, deposit dynamics, credit conditions and macro-financial linkages.
+::: {.gold-rule}
 :::
 
-::: {.research-grid}
-
-::: {.research-card}
-
-::: {.research-cover-col}
-[![](assets/research/covers/credit-economic-activity-cover.png){.research-cover fig-alt="Cover page of Dynamics Between Credit and Economic Activity"}](https://sb.gob.do/publicaciones/publicaciones-tecnicas/dinamica-entre-el-credito-y-la-actividad-economica/)
+::: {.eyebrow}
+Freddy Ogando
 :::
 
-::: {.research-content-col}
-### 2025 — Dynamics Between Credit and Economic Activity
+::::::
 
-**Institution:** Superintendencia de Bancos de la República Dominicana  
-**Authors:** Freddy Ogando and Ítalo López  
-**Type:** Technical publication
-
-This research studies the short-run interaction between credit and economic activity. A Bayesian Vector Autoregression (BVAR) model is used to estimate expected effects at both the aggregate level and across economic sectors, providing evidence on how credit conditions and real activity interact over time.
-
-[Official page](https://sb.gob.do/publicaciones/publicaciones-tecnicas/dinamica-entre-el-credito-y-la-actividad-economica/){.research-link target="_blank"}  
-[Download PDF](https://sb.gob.do/media/pimifmvl/din%C3%A1mica-entre-el-cr%C3%A9dito-y-la-actividad-econ%C3%B3mica.pdf){.research-link-secondary target="_blank"}
-:::
-
-:::
-
-
-::: {.research-card}
-
-::: {.research-cover-col}
-[![](assets/research/covers/volatility-deposits-cover.png){.research-cover fig-alt="Cover page of Volatility and Dynamics of Deposits in the Financial System"}](https://sb.gob.do/publicaciones/publicaciones-tecnicas/volatilidad-y-dinamica-de-los-depositos-en-el-sistema-financiero/)
-:::
-
-::: {.research-content-col}
-### 2025 — Volatility and Dynamics of Deposits in the Financial System
-
-**Institution:** Superintendencia de Bancos de la República Dominicana  
-**Author:** Freddy Ogando  
-**Type:** Technical publication
-
-This study analyzes deposit volatility in the financial system using daily data and volatility measures such as historical volatility and the EWMA model. The results show that deposit dynamics are sensitive to financial conditions, with episodes of higher volatility associated with increases in funding costs and signs of friction during restrictive financial environments.
-
-[Official page](https://sb.gob.do/publicaciones/publicaciones-tecnicas/volatilidad-y-dinamica-de-los-depositos-en-el-sistema-financiero/){.research-link target="_blank"}  
-[Download PDF](https://sb.gob.do/media/cimpg0xe/wp_fo_dynamic_of_deposits_and_volatility_v3.pdf){.research-link-secondary target="_blank"}
-:::
-
-:::
-
-
-
-
-
-::: {.research-card}
-
-::: {.research-cover-col}
-[![](assets/research/covers/deposits-financial-conditions-cover.png){.research-cover fig-alt="Cover page of Sensitivity of Deposits to Financial Conditions"}](https://sb.gob.do/publicaciones/publicaciones-tecnicas/sensibilidad-de-los-depositos-a-las-condiciones-financieras/)
-:::
-
-::: {.research-content-col}
-### 2025 — Sensitivity of Deposits to Financial Conditions
-
-**Institution:** Superintendencia de Bancos de la República Dominicana  
-**Author:** Freddy Ogando  
-**Type:** Analytical note
-
-This analytical note examines behavioral patterns and the sensitivity of deposits to changes in financial conditions in the Dominican Republic. The analysis contributes to understanding how depositors respond to shifts in interest rates, liquidity conditions, and broader macro-financial pressures.
-
-[Official page](https://sb.gob.do/publicaciones/publicaciones-tecnicas/sensibilidad-de-los-depositos-a-las-condiciones-financieras/){.research-link target="_blank"}  
-[Download PDF](https://sb.gob.do/media/y3qoxczu/nota_anl_sensibilidad_depositos_a_las_condiciones_fin_v2.pdf){.research-link-secondary target="_blank"}
-:::
-
-:::
-
-:::
-
-<!-- ## Contact {.section-title} -->
-
-::: {.footer-cta}
-##  Research-Driven Software Development & Automation
-
-This workflow connects research, econometrics, and software engineering to build reproducible system implementations that transform complex data into actionable intelligence.
-:::
-
+:::::::::
