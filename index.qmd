@@ -20,7 +20,7 @@ Quantitative Research · Econometrics · Financial Risk
 # Quantitative research and development for data-driven decision-making
 
 ::: {.hero-name}
-Freddy Ogando
+<!-- Freddy Ogando -->
 :::
 
 ::: {.gold-rule}
